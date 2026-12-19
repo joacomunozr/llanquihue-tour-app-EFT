@@ -52,7 +52,7 @@ public class Main {
                 // Registrar: pide los datos; el constructor valida y puede lanzar DatoInvalidoException
                 System.out.print("Nombre: ");
                 String nombre = sc.nextLine();
-                System.out.print("RUT: ");
+                System.out.print("RUT (ej: 12345678-5): ");
                 String rut = sc.nextLine();
                 System.out.print("Correo: ");
                 String correo = sc.nextLine();

@@ -6,13 +6,14 @@ Prototipo en Java de un sistema de gestión para la agencia de turismo **Llanqui
 
 Al ejecutarlo aparece un menú de consola:
 
-1. **Cargar clientes:** lee `resources/clientes.txt`. Las líneas con datos inválidos (nombre vacío, RUT con formato inválido, campos faltantes) se omiten con un aviso.
-2. **Ver clientes:** muestra todos los clientes cargados.
-3. **Buscar cliente por RUT:** devuelve el cliente o avisa que no existe.
-4. **Filtrar clientes por dominio:** muestra los clientes cuyo correo contiene el dominio indicado (por ejemplo `@mail.cl`).
-5. **Crear una reserva:** elige un cliente (por RUT) y un tour leído de `resources/tours.txt`, e indica la cantidad de personas. Calcula el total, rechaza cantidades inválidas y guarda la reserva en una lista.
-6. **Gestionar guías, vehículos y colaboradores:** abre un menú de ventanas (`JOptionPane`) para registrarlos y ver el resumen de todos.
+1. **Registrar cliente:** pide nombre, RUT (formato `12345678-5`) y correo. Si algún dato es inválido, avisa el motivo y no lo guarda.
+2. **Cargar clientes desde archivo:** lee `resources/clientes.txt`. Las líneas con datos inválidos (nombre vacío, RUT con formato inválido, campos faltantes) se omiten con un aviso.
+3. **Ver clientes:** muestra todos los clientes registrados o cargados.
+4. **Buscar cliente por RUT:** devuelve el cliente o avisa que no existe.
+5. **Filtrar clientes por dominio:** muestra los clientes cuyo correo contiene el dominio indicado (por ejemplo `@mail.cl`).
+6. **Crear una reserva:** elige un cliente (por RUT) y un tour leído de `resources/tours.txt`, e indica la cantidad de personas. Calcula el total, rechaza cantidades inválidas y guarda la reserva en una lista.
 7. **Ver reservas:** muestra las reservas creadas durante la ejecución (se guardan en memoria, no en archivo).
+8. **Gestionar guías, vehículos y colaboradores:** abre un menú de ventanas (`JOptionPane`) para registrarlos y ver el resumen de todos.
 0. **Salir.**
 
 ## Estructura del proyecto
