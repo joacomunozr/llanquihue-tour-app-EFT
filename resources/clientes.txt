@@ -1,0 +1,6 @@
+Ana Rojas;12345678-5;ana.rojas@mail.cl
+Luis Soto;98765432-1;luis.soto@mail.cl
+María Pérez;11222333-4;maria.perez@correo.cl
+Carla Díaz;sinGuion123;carla.diaz@mail.cl
+;11111111-1;sin.nombre@mail.cl
+Pedro Núñez;22222222-2
